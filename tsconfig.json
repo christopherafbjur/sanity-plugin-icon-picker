@@ -4,6 +4,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "jsx": "react-jsx",
+    "types": ["jest", "node", "testing-library__jest-dom"],
     "noEmit": true
   }
 }

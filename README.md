@@ -1,6 +1,6 @@
 # sanity-plugin-icon-picker
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 Icon picker for Sanity which let you select icons from a set of icon providers.
 
